@@ -1,0 +1,7 @@
+{
+  "name": "Jackpot TTS",
+  "description": "A slot-machine themed text-to-speech generator using Gemini 2.5. Spin the reels to select voices and win audio prizes!",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
